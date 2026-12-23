@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VenueFlow — Event Management Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <main class="dashboard">
+        <header class="dashboard-header">
+            <p class="eyebrow">Conference Management Dashboard</p>
+            <h1 id="event-name">VenueFlow Conference</h1>
+            <p class="subtitle">Fictional event configuration overview</p>
+        </header>
+
+        <section class="card-grid" aria-label="Event configuration">
+            <div class="card">
+                <span class="label">Maximum Attendees</span>
+                <strong class="value" id="max-attendees">—</strong>
+            </div>
+            <div class="card">
+                <span class="label">Registration Status</span>
+                <strong class="value" id="registration-status">—</strong>
+            </div>
+            <div class="card">
+                <span class="label">Ticket Price</span>
+                <strong class="value" id="ticket-price">—</strong>
+            </div>
+        </section>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
